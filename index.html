@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101d22"><meta name="description" content="Mi colección Pokémon: Komiya, Okubo y Croagunk/Toxicroak. Una carta por dibujo.">
+<title>Gabi's Collection</title><link rel="icon" type="image/webp" href="assets/croagunk/croagunk-pokedex.webp">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<svg class="definitions" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- El loop tiene fondo blanco. La máscara conserva también los blancos del dibujo. -->
+    <filter id="sticker" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -5 -5 -5 14.35 0" result="ink"/>
+      <feGaussianBlur in="ink" stdDeviation="2.4"/>
+      <feComponentTransfer><feFuncA type="linear" slope="22" intercept="-3.2"/></feComponentTransfer>
+      <feComposite in="SourceGraphic" operator="in"/>
+    </filter>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3 6h.5M3 12h.5M3 18h.5"/></symbol>
+    <symbol id="shine" viewBox="0 0 24 24"><path d="M10 4c1 6 2 8 8 9-6 1-7 3-8 9-1-6-2-8-8-9 6-1 7-3 8-9ZM19 2v6m-3-3h6"/></symbol>
+  </defs>
+</svg>
+<div class="scenery" aria-hidden="true"><i class="ball"></i><i class="ball"></i></div>
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <svg class="nest-ball" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="21" fill="#fcf8db"/>
+        <path d="M3 24a21 21 0 0 1 42 0" fill="#7dd472"/>
+        <path d="M6 14Q28 6 42 14M4 19Q25 11 44 19" fill="none" stroke="#ffe873" stroke-width="3"/>
+        <path d="M6 30q23 20 38-6a20.5 20.5 0 0 1-38 6" fill="#bbcec0"/>
+        <path d="M2 24h44" stroke="#15242a" stroke-width="5"/>
+        <circle cx="24" cy="24" r="8" fill="#f9ffea" stroke="#15242a" stroke-width="4"/>
+        <circle cx="24" cy="24" r="4" fill="none" stroke="#aec1ab" stroke-width="1.5"/>
+        <ellipse cx="18" cy="8" rx="5" ry="2" fill="#fff" opacity=".6" transform="rotate(-15 18 8)"/>
+      </svg>
+      <div>GABI'S COLLECTION<small>by leshuggah</small></div>
+    </div>
+    <nav class="collections" aria-label="Mis colecciones">
+      <button class="collection-tab" data-collection="komiya" aria-pressed="true"><i class="mini-ball" aria-hidden="true"></i>Komiya</button>
+      <button class="collection-tab" data-collection="okubo" aria-pressed="false"><i class="mini-ball" aria-hidden="true"></i>Okubo</button>
+      <button class="collection-tab" data-collection="frogs" aria-pressed="false"><i class="mini-ball" aria-hidden="true"></i><span>Croagunk / Toxicroak</span></button>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost" id="openStorage" title="Mi progreso"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h12l4 4v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2ZM7 3v6h9V3M7 21v-8h10v8"/></svg>Mi progreso</button>
+      <button class="btn primary" id="missingList"><svg class="icon" aria-hidden="true"><use href="#list"/></svg><span>Lista faltantes</span></button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<section class="hero">
+  <div class="hero-wall" aria-hidden="true"></div>
+  <div class="hero-text">
+    <h1 id="heroTitle">Komiya <span>Collection</span></h1>
+    <p id="mission">misión: conseguir absolutamente todos los dibujos de Tomokazu Komiya.</p>
+  </div>
+  <div class="hero-cards" id="heroCards" aria-hidden="true"></div>
+  <div class="glints" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+<p id="pendingNote" class="pending-note" hidden>Inventario pendiente de revisar con las fotos de mi carpeta.</p>
+<section class="stats" aria-label="Progreso de la colección">
+  <div class="progress-stat">
+    <button id="danceToggle" type="button" aria-label="Reproducir el baile de Croagunk" aria-controls="croaLoop">
+      <video id="croaLoop" muted loop playsinline preload="auto" width="498" height="392" tabindex="-1" aria-hidden="true" src="assets/croagunk/croagunk-loop.mp4"></video>
+      <span class="play-state" aria-hidden="true"></span>
+    </button>
+    <div class="progress-info">
+      <div class="progress-title"><span>Progreso de la colección</span><b id="percent">0%</b></div>
+      <div class="progress" role="progressbar" aria-label="Porcentaje completado" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progressBar"></div></div>
+      <div id="progressText"></div>
+    </div>
+  </div>
+  <div class="stat have">
+    <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><use href="#check" x="2" y="2" width="20" height="20"/></svg>
+    <div><div class="stat-label">Tengo</div><b id="ownedCount">0</b></div>
+  </div>
+  <div class="stat missing">
+    <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke-dasharray="3.28 3"/><path d="M8.5 12h7"/></svg>
+    <div><div class="stat-label" id="missingLabel">Me faltan</div><b id="missingCount">0</b></div>
+  </div>
+</section>
+
+<section aria-label="Catálogo de ilustraciones">
+  <div class="section-head">
+    <div class="heading"><h2>Mi <span>álbum</span></h2><span class="meta" id="results" aria-live="polite"></span></div>
+    <div class="tools">
+      <label class="searchbox">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input type="search" id="search" placeholder="Buscar carta..." aria-label="Buscar carta o expansión" autocomplete="off">
+      </label>
+      <div class="sort-wrap"><select id="sort" class="sort" aria-label="Ordenar"><option value="new">Más recientes</option><option value="old">Más antiguas</option><option value="az">Nombre A–Z</option><option value="rare">Rareza</option></select></div>
+    </div>
+  </div>
+  <div class="toolbar">
+    <div class="tabs" aria-label="Filtrar colección">
+      <button class="tab" data-tab="all" aria-pressed="true">Todas <span class="count" id="allTab"></span></button>
+      <button class="tab" data-tab="owned" aria-pressed="false">Tengo <span class="count" id="ownedTab"></span></button>
+      <button class="tab" data-tab="missing" aria-pressed="false"><span id="missingTabLabel">Faltan</span> <span class="count" id="missingTab"></span></button>
+    </div>
+    <div class="chips">
+      <button class="chip" data-chip="all" aria-pressed="true">Todas las épocas</button>
+      <button class="chip" data-chip="classic" aria-pressed="false">1999–2009</button>
+      <button class="chip" data-chip="middle" aria-pressed="false">2010–2019</button>
+      <button class="chip" data-chip="modern" aria-pressed="false">2020–hoy</button>
+      <button class="chip" data-chip="special" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#shine"/></svg>Arte completo</button>
+    </div>
+  </div>
+<div class="grid" id="gallery" aria-live="polite"></div></section>
+<footer class="bottom">Catálogo de referencia: <a id="sourceLink" href="https://pokecardillustrators.com/illustrators/tomokazu-komiya-pokemon-card-list/" target="_blank" rel="noopener">Poké Card Illustrators</a><span id="secondSource" hidden> / <a href="https://pokecardillustrators.com/pokemon/toxicroak-card-illustrators/" target="_blank" rel="noopener">Toxicroak</a></span> · Actualizado al 24/12/2026.<br>Proyecto de fan, no afiliado a Pokémon. Imágenes de cartas externas para identificación.</footer>
+</main>
+<dialog class="modal" id="detail"><div class="dialog-head"><h2>Ilustración</h2><button class="close" data-close="detail" aria-label="Cerrar">×</button></div><div id="detailContent" class="detail-body"></div></dialog>
+<dialog class="modal" id="storage"><div class="dialog-head"><h2>Mi progreso</h2><button class="close" data-close="storage" aria-label="Cerrar">×</button></div><div class="storage-body">
+<p>Los cambios se guardan automáticamente en este navegador. Para llevarlos a otro dispositivo, exportá tu progreso y después importalo allá.</p>
+<div class="storage-row"><button id="export" class="btn primary">Exportar progreso</button><button id="import" class="btn">Importar progreso</button><input id="fileInput" type="file" accept=".json,application/json" class="file"></div>
+<div class="note">Si publicás en GitHub Pages, el progreso no se sincroniza por sí solo entre PC y celu. Con el archivo JSON podés pasar tu colección de uno al otro.</div>
+<button id="reset" class="btn ghost">Volver al inventario del repositorio</button>
+</div></dialog>
+<dialog class="modal" id="want"><div class="dialog-head"><h2 id="wantTitle">Lista de faltantes</h2><button class="close" data-close="want" aria-label="Cerrar">×</button></div><div class="storage-body"><p id="wantText"></p><textarea id="wantArea" readonly rows="10" aria-label="Lista de cartas faltantes" style="width:100%;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:10px;background:#101b15;color:var(--cream);font:14px/1.5 var(--mono)"></textarea><div class="storage-row"><button class="btn primary" id="copyWant">Copiar lista</button><button class="btn" id="downloadWant">Descargar .txt</button></div></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="catalogo.js"></script>
+<script src="app.js"></script></body></html>
