@@ -29,13 +29,36 @@ function cardNode(c){const have=owned(c);const card=el('article','card'+(have?' 
 const pic=el('button','card-picture');pic.type='button';pic.setAttribute('aria-label','Ver '+c.name+' ampliada');const iw=el('span','imagewrap');const img=el('img');img.src=c.img;img.alt=c.name+' — '+c.set+' '+c.num;img.loading='lazy';img.decoding='async';img.width=400;img.height=560;img.addEventListener('error',()=>{img.hidden=true;const ph=el('span','placeholder','♡ Imagen no disponible');iw.append(ph)});iw.append(img);pic.append(iw,el('span','flag',have?'✓ TENGO':pending()?'PENDIENTE':'FALTA'));pic.onclick=()=>showDetail(c.id);card.append(pic);
 const info=el('div','card-info');const h=el('h3','',c.name);h.title=c.name;const sub=el('div','sub',(c.num?c.num+' · ':'')+c.firstYear);sub.title=c.set;info.append(h,sub);card.append(info);
 const mark=el('button','mark',have?'✓ La tengo':'+ Agregar');mark.type='button';mark.setAttribute('aria-pressed',String(have));mark.setAttribute('aria-label',(have?'Quitar ':'Agregar ')+c.name+' '+c.num);mark.onclick=()=>toggle(c.id);card.append(mark);return card}
-function render(){const q=nrm($('#search').value.trim());let filtered=catalog.filter(c=>(tab==='all'||(tab==='owned'&&owned(c))||(tab==='missing'&&!owned(c)))&&(!q||nrm(c.name+' '+c.artist+' '+c.num+' '+c.set+' '+c.firstYear+' '+(c.cameo||'')+' '+c.versions.map(v=>v.set+' '+v.num).join(' ')).includes(q))&&(chip==='all'||(chip==='classic'&&c.firstYear<2010)||(chip==='middle'&&c.firstYear>=2010&&c.firstYear<2020)||(chip==='modern'&&c.firstYear>=2020)||(chip==='special'&&['IR','AR','SIR','Ultra Rare','SR','Trainer Gallery','Pikachu Rare'].includes(c.rarity))));
+// Algunas promos son de arte completo aunque su rareza figure solo como «Promo».
+const fullArtRarities=new Set(['IR','AR','SIR','Ultra Rare','SR','Trainer Gallery','Pikachu Rare']);
+const searchText=value=>nrm(value).replace(/['’]/g,'').replace(/[–—]/g,'-');
+const searchIndex=new Map(allCards.map(c=>[c.id,searchText([
+ c.name,c.artist,c.num,c.set,c.firstYear,c.cameo,c.keywords,
+ ...c.versions.map(v=>v.set+' '+v.num)
+].join(' '))]));
+function render(){
+const terms=searchText($('#search').value).split(/\s+/).filter(Boolean);
+let filtered=catalog.filter(c=>
+ (tab==='all'||(tab==='owned'&&owned(c))||(tab==='missing'&&!owned(c)))&&
+ terms.every(term=>{
+   const index=searchIndex.get(c.id);
+   return /^\d$/.test(term) ? index.split(' ').includes(term) : index.includes(term);
+ })&&
+ (chip==='all'||(chip==='classic'&&c.firstYear<2010)||(chip==='middle'&&c.firstYear>=2010&&c.firstYear<2020)||
+ (chip==='modern'&&c.firstYear>=2020)||(chip==='special'&&(c.fullArt||fullArtRarities.has(c.rarity))))
+);
 filtered=sortCards(filtered);
 $('#results').textContent=filtered.length===catalog.length ? catalog.length+' dibujos únicos' : filtered.length+(filtered.length===1?' resultado':' resultados');
 const gallery=$('#gallery');gallery.replaceChildren();if(!filtered.length){const e=el('div','empty');e.append(el('strong','','No hay cartas acá'),el('span','','Probá otra búsqueda o cambiá los filtros.'));gallery.append(e);return}
 const fragment=document.createDocumentFragment();for(const c of filtered)fragment.append(cardNode(c));gallery.append(fragment)}
-function showDetail(id,open=true){const c=map.get(id);if(!c)return;currentDetail=id;const body=$('#detailContent');body.replaceChildren();const img=el('img');img.src=c.img;img.alt=c.name;img.addEventListener('error',()=>{img.alt='Imagen no disponible';});const right=el('div');right.append(el('div','eyebrow',owned(c)?'En mi carpeta':pending()?'Por revisar':'Por conseguir'),el('h3','',c.name),el('p','',c.set+' · '+c.num+' · '+c.firstYear+' · '+c.artist));
-const note=el('p','',c.cameo ? c.cameo+' aparece junto a '+c.name+' en esta ilustración.' : c.lang==='JA'?'Imagen de referencia japonesa. Cualquier idioma del mismo dibujo cuenta.':'Una sola ilustración, sin importar idioma, sello o acabado.');right.append(note);
+function showDetail(id,open=true){const c=map.get(id);if(!c)return;currentDetail=id;const body=$('#detailContent');body.replaceChildren();const img=el('img');img.src=c.img;img.alt=c.name;img.addEventListener('error',()=>{img.alt='Imagen no disponible';});const right=el('div');right.append(el('div','eyebrow',owned(c)?'En mi carpeta':pending()?'Por revisar':'Por conseguir'),el('h3','',c.name),el('p','',[c.set,c.num,c.firstYear,c.artist].filter(Boolean).join(' · ')));
+const note=c.note||(c.cameo ? c.cameo+' aparece junto a '+c.name+' en esta ilustración.' : c.lang==='JA'?'Imagen de referencia japonesa. Cualquier idioma del mismo dibujo cuenta.':'Una sola ilustración, sin importar idioma, sello o acabado.');
+right.append(el('p','',note));
+if(c.reference){
+ const source=el('a','card-reference','Consultar ficha de la carta');
+ source.href=c.reference;source.target='_blank';source.rel='noopener';
+ right.append(source);
+}
 const b=el('button','btn primary',owned(c)?'✓ La tengo — desmarcar':'+ Agregar a mi álbum');b.onclick=()=>toggle(id);const a=el('a','btn ghost','Ver imagen original');a.href=c.img;a.target='_blank';a.rel='noopener';a.style.display='block';a.style.textAlign='center';a.style.textDecoration='none';right.append(b,a);body.append(img,right);if(open&&!$('#detail').open)$('#detail').showModal()}
 function setTabs(t){tab=t;$$('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===tab)));render()}
 function setChip(t){chip=t;$$('[data-chip]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.chip===chip)));render()}

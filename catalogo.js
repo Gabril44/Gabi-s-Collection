@@ -139,12 +139,12 @@ const COLLECTION_DATA = {
         },
         {
           "lang": "JA",
-          "set": "Sword & Shield Promos",
-          "num": "503",
-          "year": 2019
+          "set": "Mew Jumbo Card Collection",
+          "num": "",
+          "year": 2022
         }
       ],
-      "firstYear": 2019,
+      "firstYear": 2022,
       "artist": "Tomokazu Komiya"
     },
     {
@@ -304,8 +304,8 @@ const COLLECTION_DATA = {
         {
           "lang": "JA",
           "set": "Sword & Shield Promos",
-          "num": "212",
-          "year": 2019
+          "num": "212/S-P",
+          "year": 2021
         },
         {
           "lang": "JA",
@@ -314,7 +314,7 @@ const COLLECTION_DATA = {
           "year": 2021
         }
       ],
-      "firstYear": 2019,
+      "firstYear": 2021,
       "artist": "Tomokazu Komiya"
     },
     {
@@ -355,7 +355,7 @@ const COLLECTION_DATA = {
       "name": "Celebi",
       "set": "XY Black Star Promos",
       "num": "XY187",
-      "year": 2013,
+      "year": 2017,
       "rarity": "Promo",
       "lang": "EN",
       "img": "https://img.pokecardillustrators.com/c/xy-black-star-promos/celebi-xy187.webp",
@@ -367,7 +367,7 @@ const COLLECTION_DATA = {
           "lang": "EN",
           "set": "XY Black Star Promos",
           "num": "XY187",
-          "year": 2013
+          "year": 2017
         },
         {
           "lang": "JA",
@@ -376,7 +376,7 @@ const COLLECTION_DATA = {
           "year": 2016
         }
       ],
-      "firstYear": 2013,
+      "firstYear": 2016,
       "artist": "Tomokazu Komiya"
     },
     {
@@ -450,8 +450,8 @@ const COLLECTION_DATA = {
     {
       "name": "Psyduck",
       "set": "Sun & Moon Promos",
-      "num": "286",
-      "year": 2016,
+      "num": "286/SM-P",
+      "year": 2018,
       "rarity": "Promo",
       "lang": "JA",
       "img": "https://img.pokecardillustrators.com/c/sun-and-moon-promos/psyduck-286.webp",
@@ -462,12 +462,16 @@ const COLLECTION_DATA = {
         {
           "lang": "JA",
           "set": "Sun & Moon Promos",
-          "num": "286",
-          "year": 2016
+          "num": "286/SM-P",
+          "year": 2018
         }
       ],
-      "firstYear": 2016,
-      "artist": "Tomokazu Komiya"
+      "firstYear": 2018,
+      "artist": "Tomokazu Komiya",
+      "fullArt": true,
+      "reference": "https://www.pokemon-card.com/card-search/details.php/card/35892",
+      "keywords": "Munch El grito The Scream Koduck",
+      "note": "Psyduck recrea El grito de Edvard Munch. Esta promo se distribuyó en Japón en 2018 con motivo de la exposición del Museo Metropolitano de Arte de Tokio."
     },
     {
       "name": "Psyduck",
@@ -512,8 +516,8 @@ const COLLECTION_DATA = {
         {
           "lang": "JA",
           "set": "XY Promos",
-          "num": "223",
-          "year": 2013
+          "num": "223/XY-P",
+          "year": 2016
         },
         {
           "lang": "EN",
@@ -528,14 +532,14 @@ const COLLECTION_DATA = {
           "year": 2015
         }
       ],
-      "firstYear": 2013,
+      "firstYear": 2015,
       "artist": "Tomokazu Komiya"
     },
     {
       "name": "Tyrogue",
       "set": "P Promos",
-      "num": "023",
-      "year": 2001,
+      "num": "023/P",
+      "year": 2002,
       "rarity": "Promo",
       "lang": "JA",
       "img": "https://img.pokecardillustrators.com/c/p-promos/tyrogue-023.webp",
@@ -546,12 +550,14 @@ const COLLECTION_DATA = {
         {
           "lang": "JA",
           "set": "P Promos",
-          "num": "023",
-          "year": 2001
+          "num": "023/P",
+          "year": 2002
         }
       ],
-      "firstYear": 2001,
-      "artist": "Tomokazu Komiya"
+      "firstYear": 2002,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/tyrogue-023-p-japanese-promo/",
+      "keywords": "McDonald's"
     },
     {
       "name": "Tyrogue",
@@ -2223,7 +2229,7 @@ const COLLECTION_DATA = {
       "name": "Machamp",
       "set": "Wizards Black Star Promos",
       "num": "43",
-      "year": 1999,
+      "year": 2002,
       "rarity": "Promo",
       "lang": "EN",
       "img": "https://img.pokecardillustrators.com/c/wizards-black-star-promos/machamp-43.webp",
@@ -2241,6 +2247,12 @@ const COLLECTION_DATA = {
           "lang": "EN",
           "set": "Wizards Black Star Promos",
           "num": "43",
+          "year": 2002
+        },
+        {
+          "lang": "JA",
+          "set": "Masaki Promo",
+          "num": "No. 068",
           "year": 1999
         }
       ],
@@ -3371,7 +3383,7 @@ const COLLECTION_DATA = {
       "name": "Eevee & Snorlax-GX",
       "set": "Sun & Moon Black Star Promos",
       "num": "SM169",
-      "year": 2017,
+      "year": 2019,
       "rarity": "Promo",
       "lang": "EN",
       "img": "https://img.pokecardillustrators.com/c/sun-and-moon-black-star-promos/eevee-and-snorlax-gx-sm169.webp",
@@ -3383,17 +3395,18 @@ const COLLECTION_DATA = {
           "lang": "EN",
           "set": "Sun & Moon Black Star Promos",
           "num": "SM169",
-          "year": 2017
+          "year": 2019
         },
         {
           "lang": "JA",
           "set": "Sun & Moon Promos",
-          "num": "297",
-          "year": 2016
+          "num": "297/SM-P",
+          "year": 2018
         }
       ],
-      "firstYear": 2016,
-      "artist": "Tomokazu Komiya"
+      "firstYear": 2018,
+      "artist": "Tomokazu Komiya",
+      "fullArt": true
     },
     {
       "name": "Zorua",
@@ -3416,18 +3429,18 @@ const COLLECTION_DATA = {
         {
           "lang": "JA",
           "set": "Black & White Promos",
-          "num": "021",
-          "year": 2010
+          "num": "021/BW-P",
+          "year": 2011
         }
       ],
-      "firstYear": 2010,
+      "firstYear": 2011,
       "artist": "Tomokazu Komiya"
     },
     {
       "name": "Smeargle",
       "set": "Wizards Black Star Promos",
       "num": "32",
-      "year": 1999,
+      "year": 2001,
       "rarity": "Promo",
       "lang": "EN",
       "img": "https://img.pokecardillustrators.com/c/wizards-black-star-promos/smeargle-32.webp",
@@ -3439,10 +3452,16 @@ const COLLECTION_DATA = {
           "lang": "EN",
           "set": "Wizards Black Star Promos",
           "num": "32",
-          "year": 1999
+          "year": 2001
+        },
+        {
+          "lang": "JA",
+          "set": "Pokémon Card Trainers Vol. 7",
+          "num": "No. 235",
+          "year": 2000
         }
       ],
-      "firstYear": 1999,
+      "firstYear": 2000,
       "artist": "Tomokazu Komiya"
     },
     {
@@ -3460,8 +3479,8 @@ const COLLECTION_DATA = {
         {
           "lang": "JA",
           "set": "Scarlet & Violet Promos",
-          "num": "071",
-          "year": 2022
+          "num": "071/SV-P",
+          "year": 2023
         },
         {
           "lang": "EN",
@@ -3470,7 +3489,7 @@ const COLLECTION_DATA = {
           "year": 2023
         }
       ],
-      "firstYear": 2022,
+      "firstYear": 2023,
       "artist": "Tomokazu Komiya"
     },
     {
@@ -3488,8 +3507,8 @@ const COLLECTION_DATA = {
         {
           "lang": "JA",
           "set": "PCG Promos",
-          "num": "071",
-          "year": 2003
+          "num": "071/PCG-P",
+          "year": 2005
         },
         {
           "lang": "EN",
@@ -3498,13 +3517,13 @@ const COLLECTION_DATA = {
           "year": 2005
         }
       ],
-      "firstYear": 2003,
+      "firstYear": 2005,
       "artist": "Tomokazu Komiya"
     },
     {
       "name": "Pokémon Card Fan",
       "set": "PLAY Promos",
-      "num": "008",
+      "num": "008/PLAY",
       "year": 2003,
       "rarity": "Promo",
       "lang": "JA",
@@ -3516,7 +3535,7 @@ const COLLECTION_DATA = {
         {
           "lang": "JA",
           "set": "PLAY Promos",
-          "num": "008",
+          "num": "008/PLAY",
           "year": 2003
         }
       ],
@@ -3526,8 +3545,8 @@ const COLLECTION_DATA = {
     {
       "name": "Touch Generation Change!",
       "set": "P Promos",
-      "num": "027",
-      "year": 2001,
+      "num": "027/P",
+      "year": 2002,
       "rarity": "Promo",
       "lang": "JA",
       "img": "https://img.pokecardillustrators.com/c/p-promos/touch-generation-change-027.webp",
@@ -3538,12 +3557,15 @@ const COLLECTION_DATA = {
         {
           "lang": "JA",
           "set": "P Promos",
-          "num": "027",
-          "year": 2001
+          "num": "027/P",
+          "year": 2002
         }
       ],
-      "firstYear": 2001,
-      "artist": "Tomokazu Komiya"
+      "firstYear": 2002,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/touch-generation-change-027-p-japanese-promo/",
+      "note": "En la versión 027/P, la mano que choca los cinco está a la izquierda. La otra mitad de la escena aparece en la promo sin número de New Garura.",
+      "keywords": "New Garura"
     },
     {
       "name": "Gloom",
@@ -7250,6 +7272,484 @@ const COLLECTION_DATA = {
       ],
       "firstYear": 2001,
       "artist": "Tomokazu Komiya"
+    },
+    {
+      "name": "Weedle",
+      "set": "Vending Series 1",
+      "num": "No. 013",
+      "year": 1998,
+      "rarity": "Common",
+      "lang": "JA",
+      "img": "https://pokumon.com/wp-content/uploads/2021/03/JP_004Vending.jpg",
+      "id": "vending-series-1-013-weedle",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "Vending Series 1",
+          "num": "No. 013",
+          "year": 1998
+        }
+      ],
+      "firstYear": 1998,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/weedle-expansion-sheet-1-1998-vending/",
+      "keywords": "Expansion Sheet 1 azul blue",
+      "note": "Colección japonesa de 1998, serie azul. El número impreso corresponde a la Pokédex."
+    },
+    {
+      "name": "Doduo",
+      "set": "Vending Series 1",
+      "num": "No. 084",
+      "year": 1998,
+      "rarity": "Common",
+      "lang": "JA",
+      "img": "https://pokumon.com/wp-content/uploads/2021/03/JP_028Vending.jpg",
+      "id": "vending-series-1-084-doduo",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "Vending Series 1",
+          "num": "No. 084",
+          "year": 1998
+        },
+        {
+          "lang": "JA",
+          "set": "Quick Starter Gift Set",
+          "num": "No. 084",
+          "year": 1998
+        }
+      ],
+      "firstYear": 1998,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/doduo-expansion-sheet-1-1998-vending/",
+      "keywords": "Expansion Sheet 1 azul blue",
+      "note": "Colección japonesa de 1998, serie azul. El número impreso corresponde a la Pokédex. La edición de Quick Starter Gift Set usa el mismo dibujo."
+    },
+    {
+      "name": "Chansey",
+      "set": "Vending Series 1",
+      "num": "No. 113",
+      "year": 1998,
+      "rarity": "Uncommon",
+      "lang": "JA",
+      "img": "https://pokumon.com/wp-content/uploads/2021/03/JP_031Vending.jpg",
+      "id": "vending-series-1-113-chansey",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "Vending Series 1",
+          "num": "No. 113",
+          "year": 1998
+        },
+        {
+          "lang": "JA",
+          "set": "Quick Starter Gift Set",
+          "num": "No. 113",
+          "year": 1998
+        }
+      ],
+      "firstYear": 1998,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/chansey-expansion-sheet-1-1998-vending/",
+      "keywords": "Expansion Sheet 1 azul blue",
+      "note": "Colección japonesa de 1998, serie azul. El número impreso corresponde a la Pokédex. La edición de Quick Starter Gift Set usa el mismo dibujo."
+    },
+    {
+      "name": "Machop",
+      "set": "Vending Series 2",
+      "num": "No. 066",
+      "year": 1998,
+      "rarity": "Common",
+      "lang": "JA",
+      "img": "https://pokumon.com/wp-content/uploads/2021/03/JP_057Vending.jpg",
+      "id": "vending-series-2-066-machop",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "Vending Series 2",
+          "num": "No. 066",
+          "year": 1998
+        },
+        {
+          "lang": "JA",
+          "set": "Quick Starter Gift Set",
+          "num": "No. 066",
+          "year": 1998
+        }
+      ],
+      "firstYear": 1998,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/machop-expansion-sheet-2-1998-vending/",
+      "keywords": "Expansion Sheet 2 roja red",
+      "note": "Colección japonesa de 1998, serie roja. El número impreso corresponde a la Pokédex. La edición de Quick Starter Gift Set usa el mismo dibujo."
+    },
+    {
+      "name": "Onix",
+      "set": "Vending Series 2",
+      "num": "No. 095",
+      "year": 1998,
+      "rarity": "Uncommon",
+      "lang": "JA",
+      "img": "https://pokumon.com/wp-content/uploads/2021/03/JP_059Vending.jpg",
+      "id": "vending-series-2-095-onix",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "Vending Series 2",
+          "num": "No. 095",
+          "year": 1998
+        },
+        {
+          "lang": "JA",
+          "set": "Quick Starter Gift Set",
+          "num": "No. 095",
+          "year": 1998
+        }
+      ],
+      "firstYear": 1998,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/onix-expansion-sheet-2-1998-vending/",
+      "keywords": "Expansion Sheet 2 roja red",
+      "note": "Colección japonesa de 1998, serie roja. El número impreso corresponde a la Pokédex. La edición de Quick Starter Gift Set usa el mismo dibujo."
+    },
+    {
+      "name": "Voltorb",
+      "set": "Vending Series 2",
+      "num": "No. 100",
+      "year": 1998,
+      "rarity": "Common",
+      "lang": "JA",
+      "img": "https://pokumon.com/wp-content/uploads/2021/03/JP_052Vending.jpg",
+      "id": "vending-series-2-100-voltorb",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "Vending Series 2",
+          "num": "No. 100",
+          "year": 1998
+        },
+        {
+          "lang": "JA",
+          "set": "Quick Starter Gift Set",
+          "num": "No. 100",
+          "year": 1998
+        }
+      ],
+      "firstYear": 1998,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/voltorb-expansion-sheet-2-1998-vending/",
+      "keywords": "Expansion Sheet 2 roja red",
+      "note": "Colección japonesa de 1998, serie roja. El número impreso corresponde a la Pokédex. La edición de Quick Starter Gift Set usa el mismo dibujo."
+    },
+    {
+      "name": "Koffing",
+      "set": "Vending Series 2",
+      "num": "No. 109",
+      "year": 1998,
+      "rarity": "Common",
+      "lang": "JA",
+      "img": "https://pokumon.com/wp-content/uploads/2021/03/JP_039Vending.jpg",
+      "id": "vending-series-2-109-koffing",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "Vending Series 2",
+          "num": "No. 109",
+          "year": 1998
+        }
+      ],
+      "firstYear": 1998,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/koffing-expansion-sheet-2-1998-vending/",
+      "keywords": "Expansion Sheet 2 roja red",
+      "note": "Colección japonesa de 1998, serie roja. El número impreso corresponde a la Pokédex."
+    },
+    {
+      "name": "Growlithe",
+      "set": "Vending Series 3",
+      "num": "No. 058",
+      "year": 1998,
+      "rarity": "Common",
+      "lang": "JA",
+      "img": "https://pokumon.com/wp-content/uploads/2021/03/JP_081Vending.jpg",
+      "id": "vending-series-3-058-growlithe",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "Vending Series 3",
+          "num": "No. 058",
+          "year": 1998
+        },
+        {
+          "lang": "JA",
+          "set": "Quick Starter Gift Set",
+          "num": "No. 058",
+          "year": 1998
+        }
+      ],
+      "firstYear": 1998,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/growlithe-expansion-sheet-3-1998-vending/",
+      "keywords": "Expansion Sheet 3 verde green",
+      "note": "Colección japonesa de 1998, serie verde. El número impreso corresponde a la Pokédex. La edición de Quick Starter Gift Set usa el mismo dibujo."
+    },
+    {
+      "name": "Machoke",
+      "set": "Vending Series 3",
+      "num": "No. 067",
+      "year": 1998,
+      "rarity": "Common",
+      "lang": "JA",
+      "img": "https://pokumon.com/wp-content/uploads/2021/03/JP_099Vending.jpg",
+      "id": "vending-series-3-067-machoke",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "Vending Series 3",
+          "num": "No. 067",
+          "year": 1998
+        }
+      ],
+      "firstYear": 1998,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/machoke-expansion-sheet-3-1998-vending/",
+      "keywords": "Expansion Sheet 3 verde green",
+      "note": "Colección japonesa de 1998, serie verde. El número impreso corresponde a la Pokédex."
+    },
+    {
+      "name": "Rhydon",
+      "set": "Vending Series 3",
+      "num": "No. 112",
+      "year": 1998,
+      "rarity": "Uncommon",
+      "lang": "JA",
+      "img": "https://pokumon.com/wp-content/uploads/2021/03/JP_102Vending.jpg",
+      "id": "vending-series-3-112-rhydon",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "Vending Series 3",
+          "num": "No. 112",
+          "year": 1998
+        }
+      ],
+      "firstYear": 1998,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/rhydon-expansion-sheet-3-1998-vending/",
+      "keywords": "Expansion Sheet 3 verde green",
+      "note": "Colección japonesa de 1998, serie verde. El número impreso corresponde a la Pokédex."
+    },
+    {
+      "name": "Seadra",
+      "set": "Vending Series 3",
+      "num": "No. 117",
+      "year": 1998,
+      "rarity": "Uncommon",
+      "lang": "JA",
+      "img": "https://pokumon.com/wp-content/uploads/2021/03/JP_087Vending.jpg",
+      "id": "vending-series-3-117-seadra",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "Vending Series 3",
+          "num": "No. 117",
+          "year": 1998
+        }
+      ],
+      "firstYear": 1998,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/seadra-expansion-sheet-3-1998-vending/",
+      "keywords": "Expansion Sheet 3 verde green",
+      "note": "Colección japonesa de 1998, serie verde. El número impreso corresponde a la Pokédex."
+    },
+    {
+      "name": "Farfetch'd",
+      "set": "CoroCoro Comic",
+      "num": "No. 083",
+      "year": 1998,
+      "rarity": "Promo",
+      "lang": "JA",
+      "img": "https://pokumon.com/wp-content/uploads/2021/03/JP_U043Unnumbered.jpg",
+      "id": "corocoro-1998-farfetchd",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "CoroCoro Comic",
+          "num": "No. 083",
+          "year": 1998
+        }
+      ],
+      "firstYear": 1998,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/farfetchd-corocoro-1998-unnumbered/",
+      "note": "Promo japonesa de la edición de abril de 1998 de CoroCoro Comic. Lleva el número de la Pokédex.",
+      "keywords": "Coro Coro promo"
+    },
+    {
+      "name": "New Year Present",
+      "set": "Pokémon Card Fan Club (Jumbo)",
+      "num": "",
+      "year": 2000,
+      "rarity": "Promo",
+      "lang": "JA",
+      "img": "https://pokumon.com/wp-content/uploads/2021/03/JP_U122Unnumbered.jpg",
+      "id": "fan-club-new-year-present-2000",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "Pokémon Card Fan Club (Jumbo)",
+          "num": "",
+          "year": 2000
+        }
+      ],
+      "firstYear": 2000,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/new-year-present-pokemon-card-fan-club-2000-unnumbered/",
+      "note": "Promo japonesa de gran formato del club de fans para el Año Nuevo de 2000. La ilustración muestra a Gyarados junto a varios Pokémon de tipo Dragón.",
+      "keywords": "Año Nuevo Gyarados promo"
+    },
+    {
+      "name": "Touch Generation Change!",
+      "set": "New Garura (promo sin número)",
+      "num": "",
+      "year": 2002,
+      "rarity": "Promo",
+      "lang": "JA",
+      "img": "https://pokumon.com/wp-content/uploads/2021/03/JP_U195Unnumbered.jpg",
+      "id": "new-garura-touch-generation-change-2002",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "New Garura (promo sin número)",
+          "num": "",
+          "year": 2002
+        }
+      ],
+      "firstYear": 2002,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://pokumon.com/card/touch-generation-change-new-garura-parent-child-tournament-2002-unnumbered/",
+      "note": "En esta promo japonesa sin número, la mano que choca los cinco está a la derecha. El dibujo se completa con la carta 027/P."
+    },
+    {
+      "name": "Psyduck",
+      "set": "XY Promos (Junichi Masuda)",
+      "num": "XY-P",
+      "year": 2016,
+      "rarity": "Promo",
+      "lang": "JA",
+      "img": "https://www.pokemon-card.com/assets/images/card_images/large/XYP/032148_P_KODAKKU.jpg",
+      "id": "xy-p-masuda-psyduck",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "XY Promos (Junichi Masuda)",
+          "num": "XY-P",
+          "year": 2016
+        }
+      ],
+      "firstYear": 2016,
+      "artist": "Tomokazu Komiya",
+      "reference": "https://www.pokemon-card.com/card-search/details.php/card/32148",
+      "note": "Junichi Masuda aparece junto a Psyduck en esta promo japonesa de 2016, que lleva el sello de PokéKyun Collection.",
+      "keywords": "PokéKyun Pokekyun Koduck 20 aniversario"
+    },
+    {
+      "name": "Pikachu V-UNION",
+      "set": "25th Anniversary Collection",
+      "num": "025–028/028",
+      "year": 2021,
+      "rarity": "Promo",
+      "lang": "JA",
+      "img": "https://www.pokemon-card.com/assets/images/card_images/large/S8a/040090_P_PIKACHIXYUUVUNION.jpg",
+      "id": "25th-anniversary-pikachu-v-union",
+      "owned": false,
+      "page": null,
+      "versions": [
+        {
+          "lang": "JA",
+          "set": "25th Anniversary Collection",
+          "num": "025/028",
+          "year": 2021
+        },
+        {
+          "lang": "JA",
+          "set": "25th Anniversary Collection",
+          "num": "026/028",
+          "year": 2021
+        },
+        {
+          "lang": "JA",
+          "set": "25th Anniversary Collection",
+          "num": "027/028",
+          "year": 2021
+        },
+        {
+          "lang": "JA",
+          "set": "25th Anniversary Collection",
+          "num": "028/028",
+          "year": 2021
+        },
+        {
+          "lang": "EN",
+          "set": "SWSH Black Star Promos",
+          "num": "SWSH139",
+          "year": 2021
+        },
+        {
+          "lang": "EN",
+          "set": "SWSH Black Star Promos",
+          "num": "SWSH140",
+          "year": 2021
+        },
+        {
+          "lang": "EN",
+          "set": "SWSH Black Star Promos",
+          "num": "SWSH141",
+          "year": 2021
+        },
+        {
+          "lang": "EN",
+          "set": "SWSH Black Star Promos",
+          "num": "SWSH142",
+          "year": 2021
+        }
+      ],
+      "firstYear": 2021,
+      "artist": "Tomokazu Komiya y otros 24 artistas",
+      "reference": "https://www.pokemon-card.com/card-search/details.php/card/40090/regu/all",
+      "fullArt": true,
+      "keywords": "Celebrations Pikachu V Union Jumbo 25 aniversario",
+      "note": "Cada artista dibujó un Pikachu. El de Komiya está en la pieza inferior derecha (028/028 en japonés, SWSH142 en inglés). Las cuatro partes forman una sola ilustración."
     }
   ],
   "okubo": [

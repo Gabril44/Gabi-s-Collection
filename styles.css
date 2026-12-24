@@ -543,7 +543,10 @@ header {
   .flag { right: 11px; bottom: 4px; font-size: .56rem; padding: 4px 5px }
   .detail-body { grid-template-columns: 1fr; gap: 12px; padding: 16px }
   .detail-body img { height: 45vh }
-  .detail-body h3 { font-size: 1.5rem }
+  .detail-body h3 { font-size: 1.5rem; margin-bottom: 6px }
+  .detail-body p { font-size: .92rem; margin: 7px 0 }
+  .detail-body:has(.card-reference) img { height: 40dvh }
+  .card-reference { font-size: .9rem }
   .dialog-head { padding: 12px 16px }
   .bottom { padding-bottom: 26px }
 }
